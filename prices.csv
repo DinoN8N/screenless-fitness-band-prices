@@ -1,0 +1,13 @@
+product,brand,form,purchase_eur,subscription,subscription_per_year_eur,cost_3_years_eur,cost_3_years_with_option_eur,note,source
+Amazfit Helio Strap,Amazfit,wristband,99.9,none,,99.9,,Nothing to subscribe to,https://fr.amazfit.com/products/helio-strap
+Google Fitbit Air,Google,wristband,99.99,optional,,99.99,396.66,"Optional Google Health Premium, €8.99 a month after 3 free months",https://store.google.com/fr/product/google_fitbit_air?hl=fr
+Garmin Index Sleep Monitor,Garmin,upper-arm band,169.99,optional,,169.99,,Worn on the arm at night. Connect+ is optional,https://www.garmin.com/fr-FR/p/1650098/
+FLINT Band 1.0,FLINT,wristband,179.0,none,,179.0,,AI Coach and meal photos included,https://flintband.com/commander/
+Polar Loop,Polar,wristband,179.9,none,,179.9,,"Full price, before offers",https://www.polar.com/fr/loop
+Garmin CIRQA Smart Band,Garmin,wristband,199.99,optional,,199.99,,Connect+ is optional,https://www.garmin.com/fr-FR/p/1989182
+Hume Band 2.0,Hume,wristband,327.0,optional,,327.0,,"Full price, before offers. Premium is optional",https://humehealth.com/pages/hume-bandv2
+Oura Ring 4,Oura,ring,379.0,optional,69.99,379.0,588.97,"Full price. Without the optional membership, far less data is available, according to Oura",https://ouraring.com/fr/membership
+Samsung Galaxy Ring,Samsung,ring,450.0,none,,450.0,,Needs an Android phone,https://www.samsung.com/fr/rings/galaxy-ring/buy/
+WHOOP One,WHOOP,wristband,0.0,required,199.0,597.0,,Sensor included in the membership,https://www.whoop.com/fr/fr/membership/
+WHOOP Peak,WHOOP,wristband,0.0,required,264.0,792.0,,Sensor included in the membership,https://www.whoop.com/fr/fr/membership/
+WHOOP Life,WHOOP,wristband,0.0,required,399.0,1197.0,,Sensor included in the membership,https://www.whoop.com/fr/fr/membership/
